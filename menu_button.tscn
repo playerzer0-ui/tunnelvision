@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bb4q7ab7sngfr"]
+
+[ext_resource type="Script" uid="uid://bfsvvd3tcubjm" path="res://menu_button.gd" id="1_cpvkq"]
+[ext_resource type="Texture2D" uid="uid://detv4vom1i5x5" path="res://images/play.png" id="1_yrgx8"]
+
+[node name="MenuButton" type="Node2D"]
+script = ExtResource("1_cpvkq")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -128.0
+offset_right = 128.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_yrgx8")
